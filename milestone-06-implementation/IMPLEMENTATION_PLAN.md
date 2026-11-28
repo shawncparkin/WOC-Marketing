@@ -15,6 +15,8 @@ Pilot a measurement process that connects channel spending, customer records, an
 | **2. Connect customer and sales records** | Days 31-90 | Data analyst with IT | Add customer and transaction data with appropriate identifiers and permissions; pilot **one channel, Email Newsletter**; check for duplicates; review exceptions weekly | Share of Email purchases and new customers that can be reliably matched to campaigns; discrepancies between marketing reports and sales records, tracked and resolved |
 | **3. Automate and improve** | Months 4-12 | Marketing director | Schedule data refreshes; add channels one at a time; train managers; consider additional integration tools only when the benefit justifies the cost | Channels covered; budget meetings that use the joined dashboard; hours spent preparing reports, compared with the pre-pilot baseline |
 
+**Expansion gate:** Additional channels are added only after the Email pilot's match rate, discrepancy resolution, manager adoption, and risks have been reviewed.
+
 Verified CAC is reported for a channel only when its customer and sales records are reliably linked. Until then, the dashboard labels the figure "cost per conversion."
 
 ## Pilot channel: Email Newsletter (proposed)
@@ -47,5 +49,6 @@ Start with a cloud-hosted relational database (PostgreSQL or MySQL), basic impor
 ## Open items before approval
 
 - [X] Team confirms Email as the pilot channel
+- [ ] Ella confirms WOC roles and owners
 - [X] Team approves phases and success measures
-- [X] Slide 11 updated to match this file
+- [x] Slide 11 updated to match this file
