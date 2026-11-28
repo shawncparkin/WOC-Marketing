@@ -1,4 +1,4 @@
-Milestone 3 – Thunkable Prototype and Cloud Evaluation (Kallie)
+# Milestone 3 – Thunkable Prototype and Cloud Evaluation (Kallie)
 **Owner:** Kallie Northrop — solution designer  
 Repository status: Prototype documentation, Thunkable screenshots, and an initial cloud evaluation have been uploaded. Platform comparison and final technology recommendation are still in progress. 
 ## To submit
