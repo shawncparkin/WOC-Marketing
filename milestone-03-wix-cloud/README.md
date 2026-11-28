@@ -9,5 +9,8 @@ Repository status: Prototype documentation, Thunkable screenshots, and an initia
 - [Platform and Cloud Comparison](./milestone-03-wix-cloud/platform-cloud-comparison.md)
 - [Thunkable Home Screen Screenshot](./milestone-03-wix-cloud/thunkable-home-screen.png)
 - [Thunkable Results Screen Screenshot](./milestone-03-wix-cloud/thunkable-results-screen.png)
+
+
 Milestone 3 documentation has been uploaded, including the Thunkable prototype screenshots, marketing workflow explanation, cloud evaluation, and platform comparison with a technology recommendation. The prototype currently uses simulated data and demonstrates the proposed marketing performance dashboard.
+
 **Presentation connection:** Slide 7 should use Kallie's real work to justify the recommended technology. It currently contains a provisional comparison, not the completed milestone evidence.
