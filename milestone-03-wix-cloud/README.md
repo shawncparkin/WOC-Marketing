@@ -34,4 +34,5 @@ The current prototype uses simulated data and is not connected to WOC's actual b
 ## Project Evidence
 
 The milestone folder contains prototype screenshots, documentation of the marketing workflow, the cloud evaluation, and the platform comparison.
+
 **Presentation connection:** Slide 7 should use Kallie's real work to justify the recommended technology. It currently contains a provisional comparison, not the completed milestone evidence.
