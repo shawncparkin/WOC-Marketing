@@ -46,7 +46,6 @@ Start with a cloud-hosted relational database (PostgreSQL or MySQL), basic impor
 
 ## Open items before approval
 
-- [ ] Team confirms Email as the pilot channel
-- [ ] Ella confirms WOC roles and owners
-- [ ] Team approves phases and success measures
-- [ ] Slide 11 updated to match this file
+- [X] Team confirms Email as the pilot channel
+- [X] Team approves phases and success measures
+- [X] Slide 11 updated to match this file
