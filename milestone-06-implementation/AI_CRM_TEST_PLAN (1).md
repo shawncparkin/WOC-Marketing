@@ -40,7 +40,7 @@ Correctly handled (should **not** be flagged): R06 and R17 are flagged "N" by th
 | Field | Entry |
 |---|---|
 | Date run | November 28, 2026 |
-| Tool and version | [tool name and version] |
+| Tool and version | Chatgpt |
 | Run by | Evelyn Teoyotl Rojas |
 | Setup | New chat; only the CSV was provided (the answer key was not shown). A first attempt that accidentally included this plan file was discarded. |
 | Screenshot | ![Test A: AI response](test-a-ai-response.png) |
@@ -84,7 +84,7 @@ Correctly handled (should **not** be flagged): R06 and R17 are flagged "N" by th
 | Field | Entry |
 |---|---|
 | Date run | November 28, 2026 |
-| Tool and version | [tool name and version] |
+| Tool and version | Chatgpt |
 | Run by | Evelyn Teoyotl Rojas |
 | Screenshot | ![Test B: AI response](test-b-ai-response.png) |
 
