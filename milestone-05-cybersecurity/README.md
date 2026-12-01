@@ -5,14 +5,6 @@
 
 ## Current file
 
-- [Risk-register working template](RISK_REGISTER_TEMPLATE.md) — example categories and possible controls; **not approved team ratings**
-
-## To finalize
-
-- [ ] Assess at least **three specific risks** from WOC's proposed marketing data workflow.
-- [ ] Record **likelihood, impact, practical mitigation/control, and owner** for each.
-- [ ] Explain risks in business terms (e.g., customer privacy, duplicated attribution, misleading AI outputs).
-- [ ] Distinguish **proposed** controls from those actually implemented.
-- [ ] Add the completed register to this folder and adapt Slide 9 to match it.
+- [Risk register - COMPLETED](COMPLETE_RISK_REGISTER.md) — Potential risks and recommended controls, approved likelihood/impact ratings
 
 [Back to project README](../README.md).
