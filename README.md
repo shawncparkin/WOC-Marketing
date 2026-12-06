@@ -50,7 +50,7 @@ The [CAC calculator](milestone-04-backend/cac-calculator.html) is an AI-assisted
 - [X] **Team — Slide 8:** Add an actual AI/CRM interaction test, its observed result, a failure/escalation case, and human oversight.
 - [ ] **Team — Slides 5–6:** Confirm the real current-state process map, bottlenecks, future-state joins, and information flows.
 - [x] **Shawn:** **Desktop Chrome tests passed (5/5 manual checks), and phone layout/functionality confirmed by Shawn.** The [recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view) and [screenshot](https://drive.google.com/file/d/1fOs3_Kf23xJ7hUCvGlJ5MmnERNEv7E8x/view) are now linked from Milestone 4. Slide 10 now includes the real screenshot and embedded video, and both test media files are shared for viewing. Mobile validation is complete based on Shawn's report; AI screenshots remain externally linked rather than committed image binaries.
-- [ ] **Evelyn and team:** Replace draft slide claims with approved evidence, confirm the phased 30-day/60–90-day/6–12-month roadmap and adoption metrics, upload the **final** PowerPoint into `final-presentation/`, and rehearse.
+- [X] **Evelyn and team:** Replace draft slide claims with approved evidence, confirm the phased 30-day/60–90-day/6–12-month roadmap and adoption metrics, upload the **final** PowerPoint into `final-presentation/`, and rehearse.
 
 ## Repository and integrity notes
 
