@@ -44,4 +44,4 @@ The app uses simulated performance data rather than live connections to WOC's ma
 
 ## 6. Evidence
 
-Screenshots of the Thunkable app screens will be added to this milestone folder.
+[Home screen](thunkable-prototype-home.png) · [Performance detail](thunkable-prototype-performance-details.png).

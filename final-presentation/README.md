@@ -2,7 +2,7 @@
 
 **Editable 11-slide draft:** [Open in Google Slides](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit)  
 **Rubric-to-slide guide:** [Evidence map](RUBRIC_EVIDENCE_MAP.md)  
-**Status:** This folder currently contains documentation, **not a final PowerPoint file**.
+**Status:** [December 8 review export](WOC-Marketing-Executive-Review.pptx). Google Slides is the working presentation.
 
 The draft deck includes the actual [Tableau dashboard image](../milestone-01-tableau/WOC_Marketing_Dashboard.png) with cost-per-reported-conversion figures from **Sean Siracusa's** written analysis: Email $2.91, Instagram $12.87, Google Search $40.55, and Local Radio $41.53.
 
@@ -11,8 +11,8 @@ Slide 10 now includes **Shawn's actual calculator screenshot and an embedded bro
 ## Requirements before final submission
 
 - [ ] Validate Slides 5–7 against the genuine current-state process map, SQL relationships, and Kallie's Wix/platform evaluation.
-- [ ] Add actual AI/CRM interaction-test evidence and failure/escalation case to Slide 8.
-- [ ] Replace Slide 9's draft risks with three rated entries from Ella's completed risk register.
+- [x] Add actual AI/CRM interaction-test evidence and failure/escalation case to Slide 8.
+- [x] Replace Slide 9's draft risks with three rated entries from Ella's completed risk register.
 - [x] Slide 10: Shawn's [Chrome recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view) and [screenshot](https://drive.google.com/file/d/1fOs3_Kf23xJ7hUCvGlJ5MmnERNEv7E8x/view) are included; the fictional-data caveat remains.
 - [ ] Confirm Slide 11 phases, accountable WOC owners, specific success metrics, and user adoption.
 - [ ] Check presentation link sharing, proofread, rehearse, and commit the **final** exported PPTX into this folder.
