@@ -24,7 +24,7 @@ After selecting a channel, users tap "View Performance" to navigate to a results
 The results screen displays simulated information about:
 - Marketing spend
 - Conversions
-- Customer acquisition cost (CAC)
+- Cost per reported conversion. The original screen labels Instagram’s $12.87 as “Customer Acquisition Cost.” The inputs are $142,880.37 of spend and 11,103 conversions. Verified first-time customers are unavailable, so the screen label requires correction in Thunkable.
 
 This demonstrates how combining marketing data could help WOC compare campaign performance and make more informed decisions.
 
@@ -44,4 +44,4 @@ The app uses simulated performance data rather than live connections to WOC's ma
 
 ## 6. Evidence
 
-Screenshots of the Thunkable app screens will be added to this milestone folder.
+[Home screen](thunkable-prototype-home.png) · [Performance detail](thunkable-prototype-performance-details.png).
