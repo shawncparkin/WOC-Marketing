@@ -1,34 +1,19 @@
-# WOC Marketing — Final rubric and evidence map
+# Evidence behind the executive presentation
 
-**Checked against the current GitHub folder contents, December 8, 2026.** This describes uploaded evidence versus missing or unverified work. The detailed rubric allocates **15 points to GitHub** and **85 to the presentation**; its closing text also includes a conflicting 20/80 reference.
+| Slides | Rubric category | Supporting evidence |
+|---|---|---|
+| 1–3 | B1 · Problem and strategy | [Source analysis](../milestone-01-tableau/WOC_Tableau_Performance_Analysis_Revised_Sean.docx) explains the limits of the conversion data. |
+| 4 | B2 · Dashboard | [Tableau dashboard](../milestone-01-tableau/WOC_Marketing_Dashboard.png) compares four channels. |
+| 5–6 | B3 · Process design | [SQL report](../milestone-02-sql/WOC_Track_G_SQL_Final_Organized_Sean.docx) documents four related tables and the missing customer-level inputs. |
+| 7 | B3 · Technology choice | [Platform comparison](../milestone-03-wix-cloud/platform-cloud-comparison.md) and [mobile prototype](../milestone-03-wix-cloud/thunkable-prototype.md) distinguish the lab work from the proposed integration. |
+| 8 | B4 · Responsible AI | [AI test record](../milestone-06-implementation/AI_CRM_TEST_PLAN.md) contains prompts, results, escalation rules and limitations. |
+| 9 | B5 · Governance | [Completed register](../milestone-05-cybersecurity/COMPLETE_RISK_REGISTER.md) assesses four risks and assigns controls. |
+| 10 | B6 · Working prototype | [Calculator](https://shawncparkin.github.io/WOC-Marketing/milestone-04-backend/cac-calculator.html) and [prompt log](../milestone-04-backend/PROMPT_LOG.md) demonstrate calculation logic, coding iterations and validation. |
+| 11 | B7 · Implementation | [Pilot roadmap](../milestone-06-implementation/IMPLEMENTATION_PLAN.md) describes phases, proposed owners, success measures and manager adoption. |
+| 1–11 | B8 · Communication | [Presentation and speaker notes](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit). Live delivery and timing are assessed during the presentation. |
 
-| Slide | Grading category | Present evidence | Still required |
-|---|---|---|---|
-| 1–3 | B1 — Problem framing, strategy (15) | WOC problem statement and [root README](../README.md) | Confirm measurable business value and link the rationale clearly to actual Tableau results |
-| 4 | B2 — Dashboard and insights (15) | [Sean Siracusa's Tableau dashboard](../milestone-01-tableau/WOC_Marketing_Dashboard.png) and [analysis](../milestone-01-tableau/WOC_Tableau_Performance_Analysis_Revised_Sean.docx); real image appears in the editable deck | Verify reporting period and clearly explain the distinction between cost per conversion and CAC |
-| 5 | B3 — Current state (part of 15 across Slides 5–7) | [SQL artifacts](../milestone-02-sql/) | Confirm an actual process map with handoffs and bottlenecks; the draft process is conceptual |
-| 6 | B3 — Future state | [SQL relationship image](../milestone-02-sql/sql_foreign_key_relationships.png) | Confirm joins, customer identity, attribution rules, and feasibility |
-| 7 | B3 — Platform choice | [Wix/cloud folder](../milestone-03-wix-cloud/) | Two Thunkable screenshots and a cloud comparison are committed. Confirm acceptance of Thunkable for Wix. |
-| 8 | B4 — AI/CRM automation (10) | [AI/CRM test plan and results](../milestone-06-implementation/AI_CRM_TEST_PLAN.md): [Sample data](../milestone-06-implementation/AI_TEST_SAMPLE_DATA.csv), [WOC dataset](../milestone-06-implementation/WOC_MARKETING_DATASET.csv), and screenshots of both responses are committed in the same folder | Tests run and documented by **Evelyn Teoyotl Rojas**. Single runs by one AI tool (Chatgpt); team to review before presenting. Slide 8 updated.  **Test A** on a fictional 20-record sample with 5 planted problems (AI caught 5/5 with 0 false alarms and escalated the near-duplicate to a human) and **Test B** on the real WOC dataset (AI mislabeled cost per conversion as CAC, the documented failure case); includes escalation rules and the human approval rule. |
-| 9 | B5 — Risks and governance (10) | [Completed risk register](../milestone-05-cybersecurity/COMPLETE_RISK_REGISTER.md) | Four rated entries with owners and controls are reflected on Slide 9. |
-| 10 | B6 — AI-assisted prototype (10) | [Shawn Parkin's CAC calculator](../milestone-04-backend/cac-calculator.html), [AI log](../milestone-04-backend/PROMPT_LOG.md), and actual screenshot and video in the 11-slide Google Slides deck | Shawn reports **5/5 manual Chrome tests passed**; [the ~28-second live browser recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view) and [screenshot](https://drive.google.com/file/d/1fOs3_Kf23xJ7hUCvGlJ5MmnERNEv7E8x/view) are available. Slide 10 now includes both media items; the Google Drive files permit viewer access by link. Shawn confirmed the mobile website and calculator worked on his phone; this completes his student-reported prototype QA |
-| 11 | B7 — Rollout (5) | [Information-design file](../milestone-06-implementation/WOC_Marketing_Information_Design_System.docx) and [proposed implementation plan](../milestone-06-implementation/IMPLEMENTATION_PLAN.md) (Email pilot, three phases, owners, success measures, adoption step) | **Ella:** confirm WOC owners. Phases and measures are marked approved in the plan; team confirms Email as the pilot channel; Slide 11 updated to match the plan |
-| All | B8 — Communication (5) | [Editable 11-slide Google Slides draft](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit) | Rehearse, validate all claims, confirm sharing permissions, and commit final PPTX to this folder |
+## Repository evidence
 
-## GitHub criteria (15 points)
+The [project index](../README.md) links each milestone to its owner and underlying artifact. Git history records the sequence of contributions. The itemized rubric allocates 15 points to the repository and 85 to the presentation; the closing summary gives different weights.
 
-- **A1: Progressive development (5):** Real commits and iterations are visible, but much of the initial milestone upload was clustered near the end of the semester. Preserve authentic timestamps and messages; do not rewrite earlier history.
-- **A2: Artifact completeness (5):** All six milestone folders exist. Thunkable, risk, roadmap and AI-test evidence are present. Verify Wix equivalency and final WOC role approval.
-- **A3: README and navigation (5):** The [root README](../README.md) explains the Marketing track, business problem, available artifacts, owners and honest completion status.
-
-## Useful direct links
-
-- [Live-site address to verify](https://shawncparkin.github.io/WOC-Marketing/)
-- [Calculator source](../milestone-04-backend/cac-calculator.html)
-- [Sean's dashboard](../milestone-01-tableau/WOC_Marketing_Dashboard.png)
-- [Prototype AI log and external screenshot references](../milestone-04-backend/PROMPT_LOG.md)
-- [Editable presentation draft](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit)
-- [AI/CRM test plan and results](../milestone-06-implementation/AI_CRM_TEST_PLAN.md)
-- [Proposed implementation plan](../milestone-06-implementation/IMPLEMENTATION_PLAN.md)
-
-**Reporting integrity:** Do not present fictional calculator values as WOC findings or call platform cost per conversion a verified first-time-customer CAC.
+The submitted interface uses Thunkable. The assignment overview names Wix, and acceptance of the substitution is unverified. WOC role approval and rehearsal are also outstanding.

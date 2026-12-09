@@ -1,20 +1,7 @@
-# Milestone 6 — Implementation and AI Governance Planning
+# Email pilot and responsible AI
 
-**Owner:** Ella Todd for governance/implementation, with Evelyn Teoyotl Rojas coordinating integration into the final deck  
-**Repository status:** An information-design document is uploaded; team-approved implementation milestones and measurable outcomes are still to be confirmed.
+[Implementation plan](IMPLEMENTATION_PLAN.md) · [Information-system design](WOC_Marketing_Information_Design_System.docx) · [AI test results](AI_CRM_TEST_PLAN.md)
 
-## Current file
+Marketing and Finance define a new buyer in the first month. During days 31–90, the analyst and IT match email conversions to customer purchases. Finance reviews match coverage and errors before expansion. The plan records team agreement on phases and measures; the proposed WOC roles await confirmation.
 
-- [WOC Marketing Information Design System](WOC_Marketing_Information_Design_System.docx)
-
-## To finalize Slide 11
-
-- [X] **First 30 days:** Define metrics, reconcile source availability, and assign Marketing/Finance owners.
-- [X] **Days 31–90:** Pilot a controlled data join/dashboard workflow; track data-quality and adoption measures.
-- [X] **Months 4–12:** Expand only after evaluating accuracy, adoption, and risks.
-- [X] Provide accountable roles, achievable success metrics and at least one training/change-management action.
-- [X] Ensure the presentation roadmap reflects the **actual agreed plan**, not just illustrative milestones.
-
-Any schedules and measures above are suggested structure, **not a claim the group has already approved them**.
-
-[Back to project README](../README.md).
+Evelyn Teoyotl Rojas documented two AI tests. The first flagged five planted issues in 20 fictional records. The second called conversion cost CAC and recommended budget changes without first-time buyer counts. The pilot therefore uses AI to flag exceptions for human review.

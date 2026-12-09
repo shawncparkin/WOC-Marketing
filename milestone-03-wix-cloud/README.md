@@ -12,7 +12,7 @@ The prototype demonstrates a centralized marketing performance dashboard where m
 
 - Select a marketing channel.
 - View advertising spend and conversions.
-- Review Customer Acquisition Cost (CAC).
+- View cost per reported conversion. The original Instagram screen labels this figure CAC.
 - Compare marketing channel performance.
 
 The goal is to make marketing information easier to access and support better budget decisions.
@@ -35,4 +35,4 @@ The current prototype uses simulated data and is not connected to WOC's actual b
 
 The milestone folder contains prototype screenshots, documentation of the marketing workflow, the cloud evaluation, and the platform comparison.
 
-**Presentation connection:** Slide 7 should use Kallie's real work to justify the recommended technology. It currently contains a provisional comparison, not the completed milestone evidence.
+The [platform comparison](platform-cloud-comparison.md) documents the trade-offs. The [prototype evidence](thunkable-prototype.md) includes the manager view and explains the original Instagram metric label.
