@@ -1,22 +1,21 @@
-# WOC Marketing — Executive Consulting Presentation
+# Executive presentation | What does a new customer cost?
 
-**Editable 11-slide draft:** [Open in Google Slides](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit)  
-**Rubric-to-slide guide:** [Evidence map](RUBRIC_EVIDENCE_MAP.md)  
-**Status:** [December 8 review export](WOC-Marketing-Executive-Review.pptx). Google Slides is the working presentation.
+[Present in Google Slides](https://docs.google.com/presentation/d/1JiU53bI1YgGB2jtGWRkKk16eN0A1mvKlJ7MuFDC2BTY/edit) · [Download PowerPoint](WOC-Marketing-Executive-Review.pptx) · [Slide evidence](RUBRIC_EVIDENCE_MAP.md)
 
-The draft deck includes the actual [Tableau dashboard image](../milestone-01-tableau/WOC_Marketing_Dashboard.png) with cost-per-reported-conversion figures from **Sean Siracusa's** written analysis: Email $2.91, Instagram $12.87, Google Search $40.55, and Local Radio $41.53.
+The team recommends a 90-day email pilot. WOC can already compare the cost of conversions across channels. Matching purchases to customer history will show which conversions represent newly acquired buyers.
 
-Slide 10 now includes **Shawn's actual calculator screenshot and an embedded browser-test video**. The supporting evidence consists of a [~28-second Chrome recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view) and a [screenshot](https://drive.google.com/file/d/1fOs3_Kf23xJ7hUCvGlJ5MmnERNEv7E8x/view). Shawn reported **5/5 manual tests passed**. The recording shows the starting totals, changing inputs, and an invalid-entry warning. The editable Google Slides deck has been updated; check that the embedded video plays when presenting. All calculator values are fictional.
+## Presentation flow
 
-## Requirements before final submission
+| Slides | Executive question | Evidence |
+|---|---|---|
+| 1–4 | Why start with email? | Email generated 59,486 conversions at $2.91 each. The four-channel Tableau comparison establishes the baseline. |
+| 5–7 | What would the pilot build? | SQL connects campaigns, customers and sales in the proposed design. Thunkable illustrates the mobile reporting view. |
+| 8–9 | What could go wrong? | A tested AI tool mislabeled conversion cost. The risk register assigns owners to access, configuration, customer matching and availability. |
+| 10 | Why does the denominator matter? | $4,700 divided by 290 conversions gives $16.21. The same spend divided by 64 entered new customers gives $73.44. |
+| 11 | What decision does WOC need to make? | Start with email. Review match quality before opening another channel. |
 
-- [ ] Validate Slides 5–7 against the genuine current-state process map, SQL relationships, and Kallie's Wix/platform evaluation.
-- [x] Add actual AI/CRM interaction-test evidence and failure/escalation case to Slide 8.
-- [x] Replace Slide 9's draft risks with three rated entries from Ella's completed risk register.
-- [x] Slide 10: Shawn's [Chrome recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view) and [screenshot](https://drive.google.com/file/d/1fOs3_Kf23xJ7hUCvGlJ5MmnERNEv7E8x/view) are included; the fictional-data caveat remains.
-- [ ] Confirm Slide 11 phases, accountable WOC owners, specific success metrics, and user adoption.
-- [ ] Check presentation link sharing, proofread, rehearse, and commit the **final** exported PPTX into this folder.
+## Shawn’s demonstration
 
-**Note:** The original rubric includes a detailed **15-point repository / 85-point presentation** breakdown and a conflicting **20/80** sentence. The team should confirm grading if needed.
+[Live calculator](https://shawncparkin.github.io/WOC-Marketing/milestone-04-backend/cac-calculator.html) · [28-second recording](https://drive.google.com/file/d/1PehbrF5-JSJDL8b5y9qeaOM6VpJAOQhC/view)
 
-[Back to project README](../README.md).
+The calculator uses fictional inputs. Its purpose is to demonstrate how the denominator changes the cost. Google Slides includes the recording; the PowerPoint opens it in Drive and needs internet access. All 11 slides include speaker notes.

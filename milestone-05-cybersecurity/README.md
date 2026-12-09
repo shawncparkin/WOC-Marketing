@@ -1,10 +1,5 @@
-# Milestone 5 — Cybersecurity, Privacy, and Governance
+# Risks and controls for customer acquisition reporting
 
-**Owner:** Ella Todd — risk and governance  
-**Repository status:** **Working template present; final risk assessment still needed.**
+Ella Todd’s [risk register](COMPLETE_RISK_REGISTER.md) assesses unauthorized access, cloud exposure, incorrect customer matches and loss of reporting access. The first three have medium likelihood and high impact. The outage scenario has medium likelihood and medium impact.
 
-## Current file
-
-- [Risk register - COMPLETED](COMPLETE_RISK_REGISTER.md) — Potential risks and recommended controls, approved likelihood/impact ratings
-
-[Back to project README](../README.md).
+Before launch, IT can test access removal and recovery from backup. The data analyst can reconcile sampled matches against source orders. These checks protect both customer records and the figures Finance will use in budget decisions.

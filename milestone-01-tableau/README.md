@@ -1,7 +1,6 @@
 # Milestone 1 — Tableau Dashboard and Marketing Analysis
 
 **Owner:** Sean Siracusa — data analysis  
-**Repository status:** Tableau artifacts are uploaded. Final grade/approval is not implied.
 
 ## Available files
 
@@ -22,6 +21,6 @@ The submitted analysis reports **cost per conversion**, not verified first-time-
 
 Email has the lowest cost per reported conversion in this analysis. **Do not assume that a reported conversion represents a unique new customer.**
 
-**Final use:** Slide 4 should show the [real dashboard screenshot](WOC_Marketing_Dashboard.png), describe the comparison and business implication, and explain the limitations of the source data. Sean should confirm the analysis time period and any assumptions before submission.
+The dataset spans September 1, 2025 through May 9, 2026. Email is the first pilot candidate because of its low conversion cost and high volume. Customer purchase history is needed to establish acquisition cost.
 
 [Back to project README](../README.md).

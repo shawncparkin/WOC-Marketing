@@ -1,7 +1,6 @@
 # Milestone 2 — SQL Database Logic and Solution Concept
 
 **Owner:** Sean Siracusa — data analysis  
-**Repository status:** SQL analysis and supporting visuals are uploaded; no claim is made here that the production integrations exist.
 
 ## Available files
 
@@ -13,6 +12,6 @@
 
 The proposed solution needs consistent campaign identifiers, customer identity, dates, and transaction data before WOC can calculate a reliable first-time-customer CAC. The submitted SQL artifacts help explain the data relationships and intended logic.
 
-**Final review:** Sean should confirm table/foreign-key descriptions, deduplication and join assumptions, and whether the case data can support the proposed metric. Use validated artifacts in Slides 5–6, not assumptions portrayed as live integrations.
+The four related tables are empty. The separate marketing import contains 800 records. Joining campaign and customer identifiers, validating the matches and checking prior purchases are the next steps for the pilot.
 
 [Back to project README](../README.md).
